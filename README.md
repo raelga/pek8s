@@ -11,6 +11,7 @@ Platform Engineering with Kubernetes · Live online · Castellano · 12 ECTS · 
 ## Documentación administrativa y referencias
 
 - [Propuesta universitaria](docs/proposta-universitaria.md): textos en catalán para el formulario universitario; no sustituye al calendario docente vigente.
+- [Propuesta universitaria en castellano](docs/propuesta-universitaria.md): versión de lectura y referencia en castellano.
 - [Laboratorios del curso](https://github.com/raelga/kubernetes-talks/tree/main/course): código e instrucciones reutilizables de cloud, Terraform, contenedores y Kubernetes; este repositorio contiene únicamente la planificación de la edición.
 
 ## Mantenimiento
