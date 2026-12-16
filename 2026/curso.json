@@ -1,0 +1,660 @@
+{
+  "edition": "2026–2027",
+  "timezone": "Europe/Madrid",
+  "class_hours": 3,
+  "lecture_hours": 90,
+  "sessions": [
+    {
+      "number": 1,
+      "module": "M1",
+      "title": "Fundamentos de DevOps y Platform Engineering",
+      "teacher": "René Serral\nRael Garcia",
+      "load": "verde",
+      "objective": "Distinguir DevOps, SRE y Platform Engineering, relacionar SLI, SLO y SLA e identificar los fundamentos de Terraform",
+      "contents": [
+        "Evolución de Systems Engineer, DevOps, SRE y Platform Engineering; introducción al autoservicio y a la plataforma como producto",
+        "Fiabilidad de servicios: SLI, SLO y SLA; diferencias entre indicadores, objetivos y acuerdos de nivel de servicio",
+        "Introducción a Terraform e IaC: HCL, providers, plan, apply, state, módulos y Terraform Registry",
+        "Presentación de AWS Academy: acceso al curso y al laboratorio, credenciales temporales, estado y ciclo de inicio/parada/finalización según el laboratorio asignado",
+        "Límites de tiempo, presupuesto y permisos; persistencia y limpieza según las instrucciones reales del laboratorio",
+        "Preparación y comprobación del entorno Academy para contenedores antes de la sesión 4: acceso, runtime compatible, registro y conectividad"
+      ],
+      "lab": "Repaso conceptual de roles, SLI/SLO/SLA y del flujo de Terraform; comprobar el acceso a AWS Academy y recorrer el funcionamiento del laboratorio, dejando validada la preparación necesaria para contenedores",
+      "extras": "Implantación completa de Backstage y diseño organizativo en profundidad",
+      "date": "2026-11-03",
+      "transversal_contents": [
+        {
+          "module": "M1",
+          "hours": 3,
+          "scope": "DevOps, SRE y Platform Engineering; SLI/SLO/SLA e introducción a Terraform"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "module": "M2",
+      "title": "AWS: fundamentos y aprovisionamiento como código",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Usar Terraform para crear un bucket de estado remoto y aprovisionar EC2 en AWS Academy, distinguiendo infraestructura, seguridad y arranque de la aplicación",
+      "contents": [
+        "AWS Academy: credenciales temporales, IAM, región configurada, zonas y límites del laboratorio",
+        "Terraform: HCL, providers, recursos, variables, outputs e init/plan/apply/state/destroy",
+        "S3 para el estado de Terraform: despliegue con estado local, inspección y migración al backend remoto reutilizado por los laboratorios",
+        "EC2: VPC, subredes, Security Groups, HTTP público, SSH restringible a la IP actual y bootstrap mediante user-data",
+        "Ejemplo inicial guiado de WordPress como contexto para el siguiente laboratorio de infraestructura",
+        "Contexto de ECR como registro de imágenes para las siguientes sesiones",
+        "Consulta Python preparada e IA para adaptar código",
+        "AWS Billing y Cost Explorer: consulta por servicio, región y etiquetas; presupuestos y alertas con AWS Budgets",
+        "Bloque final de 15–20 minutos: identificar costes del caso, aplicar filtros, configurar una alerta y limpiar recursos",
+        "Los datos de facturación pueden aparecer con retraso; una alerta de presupuesto no detiene automáticamente el gasto."
+      ],
+      "lab": "Crear e inspeccionar el bucket S3 de estado, migrarlo al backend remoto y reutilizarlo para EC2; practicar el ciclo de vida de Terraform, AWS CLI, HTTP y SSH. Revisar los costes y la limpieza conservando el bucket de estado compartido",
+      "extras": "Curso completo de HCL/boto3; diseño autónomo desde cero; catálogo exhaustivo de bases de datos, mensajería y serverless",
+      "date": "2026-11-05",
+      "transversal_contents": [
+        {
+          "module": "M1",
+          "hours": 1,
+          "scope": "Python para consultar recursos; generación y revisión de código con IA"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "module": "M2",
+      "title": "AWS WordPress: de EC2 con estado a instancias reemplazables",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Explicar la evolución de la infraestructura antes de Kubernetes mediante un despliegue guiado de WordPress en AWS",
+      "contents": [
+        "EC2 con WordPress y MariaDB local: reemplazar la instancia y observar la pérdida de la base de datos y los archivos subidos",
+        "Migrar MySQL a RDS privado e introducir una Elastic IP; los registros de la base de datos persisten mientras los archivos subidos locales siguen siendo efímeros",
+        "Módulos de Terraform, outputs, grafos de dependencias y estados remotos independientes; reutilizar la red y la base de datos",
+        "ALB público y Auto Scaling: comprobaciones de salud, reemplazo, bootstrap y deriva de versiones",
+        "Introducir AMI versionadas con Packer y almacenamiento de archivos multimedia en S3",
+        "Proteger secretos y estado; revisar costes de AWS, presupuestos y limpieza"
+      ],
+      "lab": "Seguir la evolución guiada de 02-wordpress, inspeccionando la configuración y comparando la persistencia tras reemplazar la instancia; usar datos desechables y conservar el bucket de estado",
+      "extras": "Laboratorios completos en Azure y GCP; SDK completos; módulos propios avanzados; comparación Pulumi con Python frente a HCL",
+      "date": "2026-11-10",
+      "transversal_contents": [
+        {
+          "module": "M1",
+          "hours": 1,
+          "scope": "Adaptación de scripts, configuración y comparación entre proveedores"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "module": "M3",
+      "title": "Fundamentos de contenedores",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Comprender el aislamiento y la ejecución de contenedores tras cerrar el laboratorio AWS.",
+      "contents": [
+        "Cierre excepcional de AWS WordPress: EC2, Auto Scaling, AMI y S3",
+        "Namespaces, cgroups, procesos, aislamiento y límites de recursos",
+        "Runtime, sistema de ficheros e introducción a imágenes y capas OCI"
+      ],
+      "lab": "Completar el cierre guiado de WordPress y explorar aislamiento y ejecución en el entorno Academy preparado; el docente verifica runtime, conectividad y permisos.",
+      "extras": "Catálogo de runtimes alternativos y builds in-cluster; firma/SBOM como extras, escaneo se concreta en el pipeline Tekton",
+      "date": "2026-11-12",
+      "transversal_contents": []
+    },
+    {
+      "number": 5,
+      "module": "M3",
+      "title": "Imágenes y contenedores",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Construir imágenes y ejecutar servicios con Docker.",
+      "contents": [
+        "Docker gestiona namespaces y cgroups para aislar y limitar contenedores",
+        "Imágenes, capas OCI, Dockerfile y construcción multi-stage",
+        "Ejecución, puertos, variables, registro, redes y volúmenes",
+        "Compose, logs, inspección y diagnóstico",
+        "Validación Python de servicios y revisión con IA: 1h transversal M1 pendiente de confirmar"
+      ],
+      "lab": "Construir y publicar una imagen, ejecutar servicios con Compose y diagnosticar un fallo; validación Python con IA pendiente de confirmar.",
+      "extras": "Orquestación avanzada de Compose y catálogo de opciones; no anticipar Kubernetes",
+      "date": "2026-11-17",
+      "transversal_contents": [
+        {
+          "module": "M1",
+          "hours": 1,
+          "scope": "Validación Python de los servicios y revisión de código con IA (1h pendiente de confirmar)"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "module": "M3",
+      "title": "De contenedores a Kubernetes",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Relacionar contenedores y orquestación e introducir Kubernetes.",
+      "contents": [
+        "Limitaciones de la ejecución manual y necesidad de orquestación",
+        "Arquitectura: control plane, nodos, API, etcd y reconciliación",
+        "Pods y ejecución de contenedores",
+        "Introducción a kind al finalizar la sesión"
+      ],
+      "lab": "Preparar un clúster kind al final de la sesión.",
+      "extras": "Runtimes alternativos y builds in-cluster; firma/SBOM opcionales; escaneo en Tekton",
+      "date": "2026-11-19",
+      "transversal_contents": []
+    },
+    {
+      "number": 7,
+      "module": "M3",
+      "title": "Fundamentos de Kubernetes",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Comprender los objetos básicos y los recursos de Kubernetes.",
+      "contents": [
+        "Namespaces, labels, annotations y selectores",
+        "Pods y manifiestos",
+        "Requests, limits y scheduling básico",
+        "Introducción a probes"
+      ],
+      "lab": "Explorar objetos y ejecutar Pods con límites de recursos e introducir probes.",
+      "extras": "Catálogo exhaustivo de controladores y scheduling avanzado",
+      "date": "2026-11-24",
+      "transversal_contents": []
+    },
+    {
+      "number": 8,
+      "module": "M3",
+      "title": "Pods, ReplicaSets y almacenamiento",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Comprender probes, ReplicaSets y almacenamiento en Kubernetes.",
+      "contents": [
+        "Preparación del entorno y Pods",
+        "Probes y ciclo de vida",
+        "ReplicaSets",
+        "Almacenamiento"
+      ],
+      "lab": "Explorar Pods, probes, ReplicaSets y almacenamiento.",
+      "extras": "Opcionales: selectores y adopción de Pods, rolling update manual con ReplicaSets y scheduling avanzado",
+      "date": "2026-11-26",
+      "transversal_contents": []
+    },
+    {
+      "number": 9,
+      "module": "M3",
+      "title": "Aplicaciones y almacenamiento en Kubernetes",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Gestionar aplicaciones en Kubernetes con sus controladores y configuración, comprendiendo la persistencia necesaria para workloads con estado.",
+      "contents": [
+        "kOps: creación del clúster y grupos de nodos",
+        "Deployments, DaemonSets y StatefulSets",
+        "Jobs y CronJobs",
+        "ConfigMaps y Secrets",
+        "Persistencia: volúmenes, PV/PVC, StorageClass, aprovisionamiento dinámico y CSI"
+      ],
+      "lab": "Desplegar el clúster con kOps; actualizar una aplicación con Deployment y ConfigMaps/Secrets; practicar StatefulSets, Jobs y CronJobs y comprobar la persistencia de una aplicación con estado.",
+      "extras": "Actualización en vivo de ConfigMap, estrategias de despliegue, snapshots/cloning y afinidad avanzados",
+      "date": "2026-12-01",
+      "transversal_contents": []
+    },
+    {
+      "number": 10,
+      "module": "M3",
+      "title": "GKE con Terraform: clúster, node pools y workloads",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Desplegar y operar GKE con Terraform, comparando node pools y workloads con EKS y kOps.",
+      "contents": [
+        "GKE zonal con Terraform: VPC, subred, control plane gestionado y kubeconfig",
+        "Node pools, autoescalado y creación de un pool adicional con etiquetas",
+        "Cuentas de servicio e identidad de workloads",
+        "StatefulSets, DaemonSets, Jobs/CronJobs y almacenamiento persistente en GKE",
+        "Costes de control plane, nodos, discos, balanceadores y tráfico; revisión de GCP Cloud Billing"
+      ],
+      "lab": "Crear el clúster y un pool adicional con Terraform; desplegar StatefulSets, DaemonSets y Jobs; comprobar volúmenes y nodos, revisar costes y destruir la infraestructura.",
+      "extras": "GKE Standard frente a Autopilot, identidad de workloads avanzada y comparación con EKS/kOps",
+      "date": "2026-12-03",
+      "transversal_contents": []
+    },
+    {
+      "number": 11,
+      "module": "M4",
+      "title": "EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Seguir el tráfico Pod→Pod, Service e Ingress y controlar dónde se programa cada Pod.",
+      "contents": [
+        "CNI, kube-proxy y red plana de Pods",
+        "CoreDNS, namespaces, nombres cortos, FQDN y search domains",
+        "Services ClusterIP, NodePort, LoadBalancer y ExternalName; endpoints y EndpointSlices",
+        "Ingress en capa 7 con ingress-nginx y anotaciones de ALB",
+        "Scheduling: nodeSelector, afinidad requerida y preferida, afinidad/antiafinidad entre Pods y topologyKey por nodo y zona"
+      ],
+      "lab": "Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces con la API de gatos; exponer con Services e Ingress; repartir réplicas con afinidad y antiafinidad y comprobar la resistencia a la caída de un nodo.",
+      "extras": "NetworkPolicy, CNI alternativos y Gateway API",
+      "date": "2026-12-10",
+      "transversal_contents": []
+    },
+    {
+      "number": 12,
+      "module": "M4",
+      "title": "Networking avanzado y application bundles: Gateway API, Helm y Kustomize",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Repasar Ingress y Gateway API en EKS y GKE, empaquetar aplicaciones y comparar estrategias de despliegue.",
+      "contents": [
+        "Ingress y Gateway API: GatewayClass, Gateway, HTTPRoute, rutas por host y path",
+        "Controladores y proxies: Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller en EKS",
+        "Application bundles: Kustomize (bases y overlays), Helm (charts y values) y operadores",
+        "Estrategias de despliegue: recreate, ramped, blue/green, canary, A/B testing y shadow",
+        "Monitorización de las estrategias y criterios para elegir una"
+      ],
+      "lab": "Desplegar Ingress y Gateway en GKE y EKS con Traefik y los controladores nativos; empaquetar la aplicación con Kustomize y Helm; recorrer las estrategias de despliegue de 06-Deployment-Strategies.",
+      "extras": "Gateway API avanzada, service mesh con Istio y entrega progresiva con Argo Rollouts",
+      "date": "2026-12-15",
+      "transversal_contents": []
+    },
+    {
+      "number": 13,
+      "module": "M4",
+      "title": "Kubernetes desde cero: construcción del clúster componente a componente",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Comprender cómo se ensamblan los componentes de Kubernetes arrancándolos manualmente.",
+      "contents": [
+        "Instancia con Terraform, Docker y binarios de Kubernetes",
+        "etcd, kube-apiserver, kubectl y creación de objetos a través de la API",
+        "kube-controller-manager, kube-scheduler, kubelet y kube-proxy",
+        "kubeconfig y certificados; RBAC y OIDC como ampliación"
+      ],
+      "lab": "Seguir 06-From-Scratch: arrancar etcd y el API server, crear objetos e incorporar controller-manager, scheduler, kubelet y kube-proxy.",
+      "extras": "Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada",
+      "date": "2026-12-17",
+      "transversal_contents": []
+    },
+    {
+      "number": 14,
+      "module": "M6",
+      "title": "Desarrollo de operators: Go y Kubebuilder/Operator SDK",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Reconocer cuándo un operator automatiza conocimiento operativo",
+      "contents": [
+        "CRD, estado deseado y reconciliación",
+        "Go mínimo para leer tipos/structs/errores",
+        "organización de Kubebuilder/Operator SDK"
+      ],
+      "lab": "Leer un operator preparado, crear un recurso, observar actuación y modificar un comportamiento pequeño",
+      "extras": "Curso Go, Cobra/Viper, concurrencia avanzada y operator desarrollado desde cero",
+      "date": "2027-01-12",
+      "transversal_contents": [
+        {
+          "module": "M1",
+          "hours": 1.5,
+          "scope": "Go aplicado y lectura/modificación del controlador"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "module": "M4",
+      "title": "Infraestructura declarativa: DNS, certificados y recursos cloud",
+      "teacher": "Rael Garcia",
+      "load": "verde",
+      "objective": "Gestionar DNS, certificados y un recurso cloud mediante controladores declarativos",
+      "contents": [
+        "Registros DNS, resolución y TTL",
+        "Cloudflare como provider",
+        "ExternalDNS",
+        "Issuer/ClusterIssuer y ACME DNS-01",
+        "protección del token",
+        "Crossplane: provider, managed resource y reconciliación; comparación breve con Terraform"
+      ],
+      "lab": "Publicar DNS y verificar HTTPS con ExternalDNS/cert-manager sobre Cloudflare; demostrar con configuración preparada un recurso cloud gestionado por Crossplane",
+      "extras": "DNSSEC/DoH, operación DNS avanzada, Crossplane Compositions/XRDs avanzados y Composition Functions",
+      "date": "2027-01-14",
+      "transversal_contents": []
+    },
+    {
+      "number": 16,
+      "module": "M4",
+      "title": "Gestión de secretos externos: Vault y External Secrets Operator",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Separar secretos de manifiestos y aplicar identidad y permisos de acceso",
+      "contents": [
+        "Vault y ESO explícitos del programa",
+        "despliegue guiado mediante Helm, operator como opción sin fijar uno",
+        "autenticación Kubernetes y política básica",
+        "SecretStore/ExternalSecret",
+        "AWS Secrets Manager como alternativa y entrega CSI frente a Secret"
+      ],
+      "lab": "Aplicación consume secreto externo, modificarlo y comprobar sincronización y comportamiento de la aplicación",
+      "extras": "HA/auto-unseal y operación Vault en producción; implantación completa de todos los backends; no exponer valores sensibles en Terraform state",
+      "date": "2027-01-19",
+      "transversal_contents": []
+    },
+    {
+      "number": 17,
+      "module": "M5",
+      "title": "Automatización de pipelines: scripting, Tekton y Trivy",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Automatizar tareas verificables y construir una imagen mediante pipeline",
+      "contents": [
+        "Git mínimo",
+        "Bash para CLI, errores y resultados, jq",
+        "Python cuando aporte valor",
+        "asistencia de IA y revisión",
+        "Tasks, Pipelines, PipelineRuns y Workspaces",
+        "Trivy en CI",
+        "Escaneo Trivy: interpretación de resultados, umbral de fallo y bloqueo de publicación"
+      ],
+      "lab": "Conectar tareas preparadas build → test → scan → publicación; provocar un fallo de Trivy, interpretar el resultado, corregir la imagen y repetir el pipeline",
+      "extras": "Curso completo de Bash/Python; Triggers/Chains avanzados y attestations",
+      "date": "2027-01-21",
+      "transversal_contents": [
+        {
+          "module": "M1",
+          "hours": 1.5,
+          "scope": "Bash/Python, errores, validaciones y ejecución automatizada"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "module": "M5",
+      "title": "Colaboración y validación de cambios: Git y Prow",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Conectar un cambio revisado con las comprobaciones conocidas de CI",
+      "contents": [
+        "Ramas, commits, PR, revisión y conflictos sencillos",
+        "ProwJobs, plugins, Tide y Deck como visión operativa",
+        "relación con pipeline Tekton"
+      ],
+      "lab": "Prow preparado, abrir un PR, observar validaciones y resolver un fallo antes del merge",
+      "extras": "Instalación completa de Prow; internals/monorepos/operaciones Git avanzadas",
+      "date": "2027-01-26",
+      "transversal_contents": []
+    },
+    {
+      "number": 19,
+      "module": "M5",
+      "title": "Despliegue declarativo y reconciliación: GitOps con ArgoCD",
+      "teacher": "Rael Garcia",
+      "load": "amarillo",
+      "objective": "Reconciliar el estado del repositorio con Kubernetes",
+      "contents": [
+        "Declarativo, versionado y pull",
+        "Application, diferencias, health y sync policies",
+        "Helm/Kustomize",
+        "drift y corrección"
+      ],
+      "lab": "Desplegar imagen producida por CI, modificar manifiesto mediante PR, observar sync y provocar drift manual",
+      "extras": "ApplicationSets avanzado, multi-tenancy, SSO y catálogo completo de hooks/waves",
+      "date": "2027-01-28",
+      "transversal_contents": []
+    },
+    {
+      "number": 20,
+      "module": "M5",
+      "title": "Métricas y alertas: Prometheus, PromQL y Alertmanager",
+      "teacher": "David Girón",
+      "load": "amarillo",
+      "objective": "Detectar fallos mediante métricas y definir cuándo alertar",
+      "contents": [
+        "Contadores/histogramas, labels/cardinalidad",
+        "scraping/exporters",
+        "Operator, ServiceMonitor/PodMonitor",
+        "tasas, errores, latencia y agregación",
+        "reglas, routing y silencios",
+        "introducción Mimir"
+      ],
+      "lab": "kube-prometheus-stack preparado, conectar la app, provocar errores/carga, consultar y comprobar una alerta",
+      "extras": "HA/federación y operación Mimir; reparto orientativo 20/30/40/25/55/10 min para métricas/recogida/PromQL/alertas/lab/cierre",
+      "date": "2027-02-02",
+      "transversal_contents": []
+    },
+    {
+      "number": 21,
+      "module": "M5",
+      "title": "Dashboards y logs: Grafana, Loki y Alloy",
+      "teacher": "David Girón",
+      "load": "amarillo",
+      "objective": "Pasar de un síntoma en métricas a mensajes que explican el fallo",
+      "contents": [
+        "Datasources, paneles y variables",
+        "dashboard de tráfico/errores/latencia",
+        "labels frente a campos de logs",
+        "Alloy para logs de Pods",
+        "LogQL, Explore y JSON"
+      ],
+      "lab": "Provocar fallo, detectarlo en el dashboard y localizar logs del mismo intervalo con configuración guiada de Alloy",
+      "extras": "Grafana as Code y operación avanzada de Loki; no enseñar todas las capacidades de Alloy",
+      "date": "2027-02-04",
+      "transversal_contents": []
+    },
+    {
+      "number": 22,
+      "module": "M5",
+      "title": "Trazas distribuidas y correlación: OpenTelemetry y Tempo",
+      "teacher": "David Girón",
+      "load": "amarillo",
+      "objective": "Localizar dónde se atasca una petición entre servicios",
+      "contents": [
+        "Spans, contexto y propagación",
+        "instrumentación automática",
+        "receivers/processors/exporters",
+        "Tempo/Grafana",
+        "trace ID en logs, enlaces y exemplars cuando proceda"
+      ],
+      "lab": "Dos servicios preparados, provocar latencia y recorrer métrica→traza→logs; Collector para trazas y Alloy para logs",
+      "extras": "SDK en profundidad, instrumentación manual completa, sampling avanzado y operación productiva de Collector/Tempo",
+      "date": "2027-02-11",
+      "transversal_contents": []
+    },
+    {
+      "number": 23,
+      "module": "M5",
+      "title": "Entrada de tráfico y service mesh: Traefik e Istio",
+      "teacher": "David Girón",
+      "load": "amarillo",
+      "objective": "Distinguir entrada externa y comunicación segura entre servicios",
+      "contents": [
+        "Traefik para routing/TLS con cert-manager",
+        "Istio para mTLS y política de acceso",
+        "reparto entre versiones como preparación de Rollouts"
+      ],
+      "lab": "Componentes preparados, modificar pocas reglas, comprobar acceso y comunicación y observar reparto de tráfico",
+      "extras": "Instalación desde cero, catálogo de middlewares, TCP/UDP, tuning Envoy y Ambient Mesh profundo",
+      "date": "2027-02-16",
+      "transversal_contents": []
+    },
+    {
+      "number": 24,
+      "module": "M5",
+      "title": "Entrega progresiva: canary y blue/green con Argo Rollouts",
+      "teacher": "David Girón",
+      "load": "amarillo",
+      "objective": "Desplegar versiones con métricas que deciden avance o rollback",
+      "contents": [
+        "Canary y blue/green",
+        "Rollouts",
+        "integración con ArgoCD, Prometheus e Istio/Traefik",
+        "análisis y rollback"
+      ],
+      "lab": "Canary principal sobre la misma app, provocar degradación y comprobar retorno; blue/green como comparación",
+      "extras": "Feature flags/Flagger/OpenFeature y estrategias avanzadas; no repetir instalación de networking",
+      "date": "2027-02-18",
+      "transversal_contents": []
+    },
+    {
+      "number": 25,
+      "module": "M5",
+      "title": "Escalado de aplicaciones y nodos: HPA, VPA, KEDA y Karpenter",
+      "teacher": "David Girón",
+      "load": "amarillo",
+      "objective": "Distinguir ajuste de recursos, réplicas y capacidad de nodos",
+      "contents": [
+        "HPA por CPU como práctica principal",
+        "recomendaciones VPA",
+        "KEDA por eventos y su uso de HPA",
+        "Karpenter ante Pods pendientes y consolidación"
+      ],
+      "lab": "Generar carga, observar HPA; consulta VPA; demos preparadas de cola KEDA y provisión/consolidación de nodos",
+      "extras": "Catálogo triggers, métricas complejas, tuning, políticas Spot/capacidad y optimización profunda de costes; evitar controladores compitiendo",
+      "date": "2027-02-23",
+      "transversal_contents": []
+    },
+    {
+      "number": 26,
+      "module": "M6",
+      "title": "Políticas de admisión y recuperación: OPA/Gatekeeper y Velero",
+      "teacher": "Marc Catrisse",
+      "load": "amarillo",
+      "objective": "Aplicar políticas de admisión y recuperar una aplicación tras una pérdida de recursos",
+      "contents": [
+        "Admisión de recursos; PSA como contexto y OPA/Gatekeeper como motor del ejemplo",
+        "ConstraintTemplates y Constraints mediante una política preparada; rechazo y corrección de un recurso",
+        "Velero: copia y restauración, alcance de recursos y datos, dependencias y límites de recuperación"
+      ],
+      "lab": "Aplicar una política OPA/Gatekeeper, rechazar y corregir un recurso; realizar backup, borrar y restaurar una aplicación con Velero",
+      "extras": "Políticas Rego complejas, catálogo de políticas, recuperación productiva avanzada, firmas y attestations",
+      "date": "2027-02-25",
+      "transversal_contents": []
+    },
+    {
+      "number": 27,
+      "module": "M6",
+      "title": "Gestión de clústeres: Cluster API y Hosted Control Planes",
+      "teacher": "Marc Catrisse",
+      "load": "amarillo",
+      "objective": "Comparar automatización del ciclo de vida y ubicación del control plane",
+      "contents": [
+        "Cluster API: creación/escalado/upgrades",
+        "HyperShift, vCluster y Kamaji: aislamiento, arquitectura y casos de uso",
+        "enfoques no equivalentes"
+      ],
+      "lab": "Demostraciones preparadas y comparación de responsabilidades, sin asumir integración universal de todas las herramientas",
+      "extras": "Instalación de todos los productos y operación avanzada",
+      "date": "2027-03-02",
+      "transversal_contents": []
+    },
+    {
+      "number": 28,
+      "module": "M6",
+      "title": "Serverless en Kubernetes: Knative y Virtual Kubelet",
+      "teacher": "Marc Catrisse",
+      "load": "verde",
+      "objective": "Entender cuándo usar ejecución orientada a demanda sobre Kubernetes",
+      "contents": [
+        "Knative Serving, revisions, routing y scale-to-zero",
+        "contexto serverless",
+        "Virtual Kubelet: nodos virtuales e integración con capacidad de ejecución externa; diferencias con Knative"
+      ],
+      "lab": "Publicar un servicio Knative, observar revisions y scale-to-zero; demostrar con un entorno preparado el modelo de nodo virtual de Virtual Kubelet",
+      "extras": "Knative Eventing avanzado, plataforma serverless completa y desarrollo de providers Virtual Kubelet",
+      "date": "2027-03-04",
+      "transversal_contents": []
+    },
+    {
+      "number": 29,
+      "module": "M6",
+      "title": "Conectividad multi-cluster: Istio, Cilium Cluster Mesh y Submariner",
+      "teacher": "Marc Catrisse",
+      "load": "amarillo",
+      "objective": "Comparar conectividad de servicios y redes entre clústeres",
+      "contents": [
+        "Istio multicluster",
+        "Cilium Cluster Mesh",
+        "Submariner",
+        "identidad, conectividad y limitaciones",
+        "distinguir sus ámbitos"
+      ],
+      "lab": "Diagramas y demostración preparada de tráfico entre clústeres, comparando opciones",
+      "extras": "Desplegar las tres soluciones desde cero",
+      "date": "2027-03-11",
+      "transversal_contents": []
+    },
+    {
+      "module": "PF",
+      "title": "Presentación y defensa del Trabajo Final",
+      "teacher": "René Serral\nRael Garcia",
+      "load": "amarillo",
+      "objective": "Presentar y justificar una plataforma reproducible integrada durante el curso",
+      "contents": [
+        "Arquitectura, decisiones técnicas y resultados del proyecto",
+        "Demo end-to-end: despliegue, diagnóstico y recuperación",
+        "Defensa oral y preguntas"
+      ],
+      "lab": "Presentación del repositorio y documentación, demostración funcional y defensa ante René Serral y Rael Garcia",
+      "extras": "Ampliaciones voluntarias del proyecto; las tecnologías de profundización no son requisitos obligatorios",
+      "transversal_contents": [],
+      "number": 30,
+      "date": "2027-03-18"
+    }
+  ],
+  "non_teaching_dates": {
+    "2026-12-08": "La Immaculada",
+    "2026-12-24": "Vacaciones de Navidad",
+    "2026-12-29": "Vacaciones de Navidad",
+    "2026-12-31": "Vacaciones de Navidad",
+    "2027-01-05": "Vacaciones de Navidad",
+    "2027-02-09": "Festivo universitario",
+    "2026-12-22": "Descanso de la semana de Navidad",
+    "2027-01-07": "Descanso de la semana de Reyes",
+    "2027-03-09": "Sin clase",
+    "2027-03-16": "Trabajo autónomo para finalizar el TFG"
+  },
+  "reserve_dates": [],
+  "project_dates": [
+    "2027-03-18"
+  ],
+  "transversal_modules": {
+    "M1": {
+      "ects": 1.5,
+      "contact_hours": 9,
+      "dedicated_hours": 3,
+      "integrated_hours": 6,
+      "included_in_lecture_hours": true,
+      "independent_work": [
+        "Adaptar un script entre proveedores",
+        "Añadir validaciones y manejo de errores",
+        "Modificar el ejemplo de Go y explicar el comportamiento del controlador"
+      ]
+    }
+  },
+  "project": {
+    "presentation_session": 30,
+    "teachers": [
+      "René Serral",
+      "Rael Garcia"
+    ],
+    "development": "Trabajo autónomo e integración progresiva de las prácticas",
+    "last_content_class": "2027-03-11",
+    "preparation_day_without_class": "2027-03-16"
+  },
+  "teachers": [
+    {
+      "name": "René Serral",
+      "linkedin": "https://www.linkedin.com/in/ren%C3%A9-serral-graci%C3%A0-9b219648/"
+    },
+    {
+      "name": "Rael Garcia",
+      "linkedin": "https://www.linkedin.com/in/rael/"
+    },
+    {
+      "name": "David Girón",
+      "linkedin": "https://www.linkedin.com/in/duhowpi/"
+    },
+    {
+      "name": "Marc Catrisse",
+      "linkedin": "https://www.linkedin.com/in/marc-catrisse-99b065128/"
+    }
+  ]
+}
