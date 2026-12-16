@@ -1,0 +1,33 @@
+sesion,fecha,horario,zona_horaria,modulo,titulo,descripcion,docente,concentracion,contenido_m1,horas_m1_incluidas
+1,2026-11-03,18:00–21:00,Europe/Madrid,M1,Fundamentos de DevOps y Platform Engineering,,"René Serral
+Rael Garcia",verde,"DevOps, SRE y Platform Engineering; SLI/SLO/SLA e introducción a Terraform",3
+2,2026-11-05,18:00–21:00,Europe/Madrid,M2,AWS: fundamentos y aprovisionamiento como código,,Rael Garcia,amarillo,Python para consultar recursos; generación y revisión de código con IA,1
+3,2026-11-10,18:00–21:00,Europe/Madrid,M2,AWS WordPress: de EC2 con estado a instancias reemplazables,,Rael Garcia,amarillo,"Adaptación de scripts, configuración y comparación entre proveedores",1
+4,2026-11-12,18:00–21:00,Europe/Madrid,M3,Fundamentos de contenedores,,Rael Garcia,amarillo,,
+5,2026-11-17,18:00–21:00,Europe/Madrid,M3,Imágenes y contenedores,,Rael Garcia,amarillo,Validación Python de servicios y revisión de código con IA (pendiente de confirmar),1
+6,2026-11-19,18:00–21:00,Europe/Madrid,M3,De contenedores a Kubernetes,,Rael Garcia,amarillo,,
+7,2026-11-24,18:00–21:00,Europe/Madrid,M3,Fundamentos de Kubernetes,,Rael Garcia,amarillo,,
+8,2026-11-26,18:00–21:00,Europe/Madrid,M3,"Pods, ReplicaSets y almacenamiento","Preparación del entorno, probes, ReplicaSets y almacenamiento",Rael Garcia,amarillo,,
+9,2026-12-01,18:00–21:00,Europe/Madrid,M3,Aplicaciones y almacenamiento en Kubernetes,"kOps, ConfigMaps y Secrets, Deployments, StatefulSets, Jobs/CronJobs y persistencia",Rael Garcia,amarillo,,
+10,2026-12-03,18:00–21:00,Europe/Madrid,M3,"GKE con Terraform: clúster, node pools y workloads","GKE zonal, node pool adicional, StatefulSets, DaemonSets, Jobs y costes",Rael Garcia,amarillo,,
+11,2026-12-10,18:00–21:00,Europe/Madrid,M4,"EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad","CNI, kube-proxy, CoreDNS, tipos de Service, Ingress y scheduling",Rael Garcia,amarillo,,
+12,2026-12-15,18:00–21:00,Europe/Madrid,M4,"Networking avanzado y application bundles: Gateway API, Helm y Kustomize","Ingress y Gateway con Traefik, GKE y EKS; app bundles y estrategias de despliegue",Rael Garcia,amarillo,,
+13,2026-12-17,18:00–21:00,Europe/Madrid,M4,Kubernetes desde cero: construcción del clúster componente a componente,"etcd, API server, controller-manager, scheduler, kubelet y kube-proxy",Rael Garcia,amarillo,,
+14,2027-01-12,18:00–21:00,Europe/Madrid,M6,Desarrollo de operators: Go y Kubebuilder/Operator SDK,,Rael Garcia,amarillo,Go aplicado y lectura/modificación del controlador,1.5
+15,2027-01-14,18:00–21:00,Europe/Madrid,M4,"Infraestructura declarativa: DNS, certificados y recursos cloud",,Rael Garcia,verde,,
+16,2027-01-19,18:00–21:00,Europe/Madrid,M4,Gestión de secretos externos: Vault y External Secrets Operator,,Rael Garcia,amarillo,,
+17,2027-01-21,18:00–21:00,Europe/Madrid,M5,"Automatización de pipelines: scripting, Tekton y Trivy",,Rael Garcia,amarillo,"Bash/Python, errores, validaciones y ejecución automatizada",1.5
+18,2027-01-26,18:00–21:00,Europe/Madrid,M5,Colaboración y validación de cambios: Git y Prow,,Rael Garcia,amarillo,,
+19,2027-01-28,18:00–21:00,Europe/Madrid,M5,Despliegue declarativo y reconciliación: GitOps con ArgoCD,,Rael Garcia,amarillo,,
+20,2027-02-02,18:00–21:00,Europe/Madrid,M5,"Métricas y alertas: Prometheus, PromQL y Alertmanager",,David Girón,amarillo,,
+21,2027-02-04,18:00–21:00,Europe/Madrid,M5,"Dashboards y logs: Grafana, Loki y Alloy",,David Girón,amarillo,,
+22,2027-02-11,18:00–21:00,Europe/Madrid,M5,Trazas distribuidas y correlación: OpenTelemetry y Tempo,,David Girón,amarillo,,
+23,2027-02-16,18:00–21:00,Europe/Madrid,M5,Entrada de tráfico y service mesh: Traefik e Istio,,David Girón,amarillo,,
+24,2027-02-18,18:00–21:00,Europe/Madrid,M5,Entrega progresiva: canary y blue/green con Argo Rollouts,,David Girón,amarillo,,
+25,2027-02-23,18:00–21:00,Europe/Madrid,M5,"Escalado de aplicaciones y nodos: HPA, VPA, KEDA y Karpenter",,David Girón,amarillo,,
+26,2027-02-25,18:00–21:00,Europe/Madrid,M6,Políticas de admisión y recuperación: OPA/Gatekeeper y Velero,,Marc Catrisse,amarillo,,
+27,2027-03-02,18:00–21:00,Europe/Madrid,M6,Gestión de clústeres: Cluster API y Hosted Control Planes,,Marc Catrisse,amarillo,,
+28,2027-03-04,18:00–21:00,Europe/Madrid,M6,Serverless en Kubernetes: Knative y Virtual Kubelet,,Marc Catrisse,verde,,
+29,2027-03-11,18:00–21:00,Europe/Madrid,M6,"Conectividad multi-cluster: Istio, Cilium Cluster Mesh y Submariner",,Marc Catrisse,amarillo,,
+30,2027-03-18,18:00–21:00,Europe/Madrid,PF,Presentación y defensa del Trabajo Final,,"René Serral
+Rael Garcia",amarillo,,
