@@ -209,7 +209,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 |---|---|
 | **Cobertura requerida** | CNI, kube-proxy y red plana; CoreDNS, namespaces, nombres cortos, FQDN y search domains; Services ClusterIP/NodePort/LoadBalancer/ExternalName, endpoints y EndpointSlices; Ingress en capa 7 con ingress-nginx y anotaciones de ALB; scheduling con nodeSelector, afinidad requerida/preferida, afinidad y antiafinidad entre Pods y topologyKey por nodo y zona. |
 | **Resultado de aprendizaje** | Seguir el tráfico Pod→Pod, Service e Ingress y controlar dónde se programa cada Pod. |
-| **Actividad práctica** | Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces; exponer con Services e Ingress; repartir réplicas con afinidad y comprobar la resistencia a la caída de un nodo o zona. |
+| **Actividad práctica** | Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces; exponer con Services e Ingress; repartir réplicas con afinidad y comprobar la resistencia a la caída de un nodo o zona. Ampliar con 04.7 (afinidad entre despliegues) y 04.9 (topology spread constraints) para comparar reparto garantizado con antiafinidad. |
 | **Requisitos de preparación** | Permisos y cuotas Academy, Terraform, clúster de respaldo, CNI y controlador de entrada; verificar costes y limpieza. |
 | **Contenido complementario** | NetworkPolicy, CNI alternativos y Gateway API. |
 
@@ -237,7 +237,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 |---|---|
 | **Cobertura requerida** | Instancia con Terraform, Docker y binarios; etcd, kube-apiserver, kubectl y objetos vía API; kube-controller-manager, kube-scheduler, kubelet y kube-proxy; kubeconfig y certificados. |
 | **Resultado de aprendizaje** | Comprender el ensamblaje de Kubernetes arrancando sus componentes manualmente. |
-| **Actividad práctica** | Seguir 06-From-Scratch: etcd, API server, objetos, controller-manager, scheduler, kubelet y kube-proxy. |
+| **Actividad práctica** | Seguir 06-From-Scratch: etcd, API server, objetos, controller-manager, scheduler, kubelet y kube-proxy. Opcional: 07-Security/RBAC para dar permisos a un ServiceAccount y comprobar el 403 antes del binding y el 200 después. |
 | **Requisitos de preparación** | Cuenta AWS Academy, Terraform, instancia, binarios y material del laboratorio 06; comprobar costes y limpieza. |
 | **Contenido complementario** | Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada. |
 
