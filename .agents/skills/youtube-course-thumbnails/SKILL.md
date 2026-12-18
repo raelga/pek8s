@@ -50,3 +50,5 @@ For Session 3, the agreed wording was “DE EC2 A AUTO SCALING” with “STATEL
 ## Deliverable
 
 Use a predictable filename such as `youtube-session03-thumbnail.png`. Return the finished image and briefly note the headline and any meaningful departure from the reference system. Do not upload or replace a YouTube thumbnail unless the user explicitly asks for that action.
+
+To render the template instead of drawing it by hand, use `scripts/thumbnail.py` in the [publishing skill](../course-video-publishing/SKILL.md); it holds the measured geometry and the palette. Uploading, chapters and descriptions belong to that same skill.
