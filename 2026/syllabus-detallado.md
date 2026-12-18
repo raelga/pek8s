@@ -222,17 +222,17 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Ampliación:** NetworkPolicy, CNI alternativos y Gateway API.
 
-### Sesión 12 · Networking avanzado y application bundles: Gateway API, Helm y Kustomize
+### Sesión 12 · Taints, tolerations y application bundles: Kustomize, Helm y operadores
 
 **Fecha:** 15/12/2026 · 18:00–21:00 · **Docente:** Rael Garcia.
 
-**Objetivo:** Repasar Ingress y Gateway API en EKS y GKE, empaquetar aplicaciones y comparar estrategias de despliegue.
+**Objetivo:** Cerrar el scheduling con taints y tolerations, y pasar de aplicar manifiestos a mano a empaquetar y gestionar aplicaciones con Kustomize, Helm y operadores.
 
-**Contenido principal:** Ingress y Gateway API: GatewayClass, Gateway y HTTPRoute, rutas por host y path. Controladores y proxies con Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller en EKS. Application bundles de `04.8-application-bundles`: Kustomize (bases y overlays), Helm (charts y values) y operadores. Estrategias de `06-Deployment-Strategies`: recreate, ramped, blue/green, canary, A/B testing y shadow, con monitorización y criterios de elección.
+**Contenido principal:** Taints y tolerations: efectos `NoSchedule`, `PreferNoSchedule` y `NoExecute`, operadores `Equal` y `Exists`, `tolerationSeconds` y evicción; combinación de node selector y toleration para reservar un pool dedicado; taints gestionados por Kubernetes (`not-ready`, `unreachable`, `memory-pressure`, `disk-pressure`). Application bundles de `04.8-application-bundles`: manifiestos planos, Kustomize (bases, overlays y ConfigMap con hash que fuerza el rollout), Helm (charts, values, revisiones y rollback) y operadores (CRD, reconciliación y Grafana Operator).
 
-**Práctica / evidencia:** Desplegar Ingress y Gateway en GKE y EKS con Traefik y los controladores nativos; empaquetar la aplicación con Kustomize y Helm; recorrer las estrategias de despliegue y observar el tráfico.
+**Práctica / evidencia:** Recorrer `04.6` sobre un clúster multi-nodo con un pool etiquetado; desplegar `04.8` con Kustomize, Helm y el operador de Grafana.
 
-**Ampliación:** Gateway API avanzada, service mesh con Istio y entrega progresiva con Argo Rollouts.
+**Ampliación:** Ingress y Gateway API con Traefik, GKE y EKS (sesión 23); estrategias de despliegue de `06-Deployment-Strategies`.
 
 ### Sesión 13 · Kubernetes desde cero: construcción del clúster componente a componente
 
@@ -593,7 +593,7 @@ Material complementario para profundizar mediante trabajo autónomo o formación
 - **Sesión 9 · Aplicaciones y almacenamiento en Kubernetes:** Snapshots/cloning avanzados y comparación exhaustiva de drivers de almacenamiento.
 - **Sesión 10 · GKE con Terraform:** GKE Standard/Autopilot, identidad de workloads avanzada y comparación con EKS/kOps.
 - **Sesión 11 · EKS y networking en Kubernetes:** NetworkPolicy, CNI alternativos, Gateway API y rutas avanzadas; el service mesh se desarrolla con Traefik/Istio.
-- **Sesión 12 · Networking avanzado y application bundles:** Gateway API avanzada, service mesh con Istio y entrega progresiva con Argo Rollouts.
+- **Sesión 12 · Taints, tolerations y application bundles:** Taints personalizados y políticas de evicción avanzadas; operadores escritos propios y OLM; Gateway API y estrategias de despliegue se desarrollan en la sesión 23.
 - **Sesión 13 · Kubernetes desde cero:** Alta disponibilidad, TLS bootstrapping, RBAC/OIDC y recuperación avanzada.
 - **Sesión 14 · Desarrollo de operators: Go y Kubebuilder/Operator SDK:** Curso Go, Cobra/Viper, concurrencia avanzada y operator desarrollado desde cero.
 - **Sesión 15 · Infraestructura declarativa: DNS, certificados y recursos cloud:** DNSSEC/DoH, operación DNS avanzada, Crossplane Compositions/XRDs avanzados y Composition Functions.
