@@ -33,7 +33,7 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 - [09 · Aplicaciones y almacenamiento en Kubernetes](#sesion-09) — M3
 - [10 · GKE con Terraform: clúster, node pools y workloads](#sesion-10) — M3
 - [11 · EKS y networking en Kubernetes: servicios, DNS, Ingress y afinidad](#sesion-11) — M4
-- [12 · Networking avanzado y application bundles: Gateway API, Helm y Kustomize](#sesion-12) — M4
+- [12 · Taints, tolerations y application bundles: Kustomize, Helm y operadores](#sesion-12) — M4
 - [13 · Kubernetes desde cero: construcción del clúster componente a componente](#sesion-13) — M4
 - [14 · Desarrollo de operators: Go y Kubebuilder/Operator SDK](#sesion-14) — M6
 - [15 · Infraestructura declarativa: DNS, certificados y recursos cloud](#sesion-15) — M4
@@ -215,17 +215,17 @@ La distribución de M1 es: sesión 1, 3h; sesión 2, 1h de Python e IA; sesión 
 
 <a id="sesion-12"></a>
 
-### 12 · Networking avanzado y application bundles: Gateway API, Helm y Kustomize
+### 12 · Taints, tolerations y application bundles: Kustomize, Helm y operadores
 
 **M4 · Rael Garcia · 3 horas · Concentración 🟡 Media**
 
 | Apartado | Contenido |
 |---|---|
-| **Cobertura requerida** | Ingress y Gateway API (GatewayClass, Gateway, HTTPRoute); controladores Traefik, GKE Ingress/Gateway y AWS Load Balancer Controller; application bundles de 04.8-application-bundles con Kustomize, Helm y operadores; estrategias de 06-Deployment-Strategies: recreate, ramped, blue/green, canary, A/B y shadow. |
-| **Resultado de aprendizaje** | Publicar aplicaciones con Ingress y Gateway en EKS/GKE, empaquetarlas y comparar estrategias de despliegue. |
-| **Actividad práctica** | Desplegar Ingress y Gateway en GKE y EKS; empaquetar con Kustomize y Helm; recorrer las estrategias y observar el tráfico. |
-| **Requisitos de preparación** | Clústeres EKS y GKE, controladores de Ingress, Traefik, Gateway API CRDs, Helm y manifiestos de 04.8 y 05 preparados; comprobar costes y limpieza. |
-| **Contenido complementario** | Gateway API avanzada, Istio y Argo Rollouts. |
+| **Cobertura requerida** | Taints y tolerations con sus tres efectos (NoSchedule, PreferNoSchedule, NoExecute), operadores Equal y Exists, tolerationSeconds y evicción; node selector más toleration sobre un pool dedicado; taints gestionados por Kubernetes. Application bundles de 04.8-application-bundles: manifiestos planos frente a Kustomize (bases, overlays y ConfigMap con hash), Helm (charts, values, revisiones y rollback) y operadores (CRD, reconciliación y Grafana Operator). |
+| **Resultado de aprendizaje** | Reservar nodos con taints y tolerations, y elegir entre manifiestos, Kustomize, Helm u operador según el caso. |
+| **Actividad práctica** | Recorrer 04.6 sobre un clúster multi-nodo con un pool etiquetado; desplegar 04.8 con Kustomize, Helm y el operador de Grafana. |
+| **Requisitos de preparación** | Clúster multi-nodo (kind, EKS o GKE) con un nodo etiquetado para las demos de taints; Helm 3, kustomize y acceso a ghcr.io para el operador de Grafana; limpieza de CRDs al terminar. |
+| **Contenido complementario** | Ingress y Gateway API con Traefik, GKE y EKS (sesión 23); estrategias de despliegue de 06-Deployment-Strategies. |
 
 <a id="sesion-13"></a>
 
