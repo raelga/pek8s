@@ -218,7 +218,7 @@ M3 abarca las sesiones 4–10 y suma 7 sesiones · 21h · 2 ECTS.
 
 **Contenido principal:** CNI, kube-proxy y red plana de Pods; CoreDNS, namespaces, nombres cortos, FQDN y search domains; Services ClusterIP, NodePort, LoadBalancer y ExternalName, endpoints y EndpointSlices; Ingress en capa 7 con ingress-nginx y anotaciones de ALB; scheduling con nodeSelector, afinidad requerida y preferida, afinidad y antiafinidad entre Pods, topologyKey por nodo y por zona de disponibilidad.
 
-**Práctica / evidencia:** Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces con la API de gatos; exponer con Services e Ingress; repartir réplicas con afinidad y antiafinidad y comprobar la resistencia a la caída de un nodo o de una zona.
+**Práctica / evidencia:** Desplegar EKS con Terraform; comprobar DNS y aislamiento por namespaces con la API de gatos; exponer con Services e Ingress; repartir réplicas con afinidad y antiafinidad y comprobar la resistencia a la caída de un nodo o de una zona. Ampliar con 04.7 (afinidad entre despliegues) y 04.9 (topology spread constraints) para comparar reparto garantizado con antiafinidad.
 
 **Ampliación:** NetworkPolicy, CNI alternativos y Gateway API.
 
