@@ -14,8 +14,10 @@ Create a new thumbnail for each course video while keeping the visual identity e
 Before designing, inspect the original images in the repository's [2026 assets folder](../../../2026/assets/) and use them as the actual visual template, not merely as inspiration. Resolve all links below relative to this `SKILL.md`:
 
 - [Session 1 / Fundamentals](../../../2026/assets/thumbnails/youtube-session01-thumbnail.png)
+- [Session 12 / From manifests to the operator](../../../2026/assets/thumbnails/youtube-session12-thumbnail.png) — regeneration template without institution
+- [Session 13 / Kubernetes from scratch](../../../2026/assets/thumbnails/youtube-session13-thumbnail.png)
 - [Session 2 / Cloud, Infrastructure as Code](../../../2026/assets/thumbnails/youtube-session02-thumbnail.png)
-- [Course banner](../../../2026/assets/branding/course-banner.png) — supporting brand reference
+- [Course banner](../../../2026/assets/branding/channel-banner.png) — supporting brand reference (neutral banner; historical thumbnails use the brand system without any institution)
 - [Session 3 / AWS](../../../2026/assets/thumbnails/youtube-session03-thumbnail.png) — example of the approved orange AWS panel, not a replacement for the original templates
 
 Inspect the Session 1 and 2 originals directly before designing. Do not reconstruct the template from memory or from an unapproved later thumbnail.

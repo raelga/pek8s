@@ -1,4 +1,4 @@
-![Platform Engineering with Kubernetes](assets/branding/course-banner.png)
+![pek8s — Platform Engineering with Kubernetes](assets/branding/channel-banner.png)
 
 # Posgrado en Platform Engineering y DevOps con Kubernetes
 
